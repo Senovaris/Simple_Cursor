@@ -1,3 +1,10 @@
+## [1.7.5] - 2026-12-06
+
+### Added
+- Support for patch 12.1.7 and Forever
+
+---
+
 ## [1.7.4] - 2026-10-08
 
 ### Added
